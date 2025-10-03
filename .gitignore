@@ -1,0 +1,51 @@
+# Android Studio files
+.gradle/
+build/
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+*.iml
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Firebase (sensitive)
+google-services.json
+
+# APK files
+*.apk
+*.aab
+
+# Keystore files
+*.jks
+*.keystore
+
+# Large model files
+*.dlc
+*.onnx
+*.tflite
+
+# Raw data
+raw/
+val2017/
+*.raw
+
+# Build outputs
+app/build/
+app/release/
+
+# Logs
+*.log
